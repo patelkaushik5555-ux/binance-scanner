@@ -106,7 +106,7 @@ def run():
     except Exception as e:
         print("ERROR:", e)
 
-if _name_ == "_main_":
+if __name__ == "__main__":
     threading.Thread(target=start_web_server, daemon=True).start()
     print("Scanner Started on Cloud Server!")
     send_tg("✅ <b>Binance Scanner Started!</b>\nServer is Live 24/7.")
